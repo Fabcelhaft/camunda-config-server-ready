@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>2.6.2</version>
+		<version>4.2.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>net.fabcelhaft.camunda</groupId>
@@ -14,9 +14,9 @@
 	<name>camunda-config-server-ready</name>
 	<description>Demo project for Spring Boot</description>
 	<properties>
-		<java.version>11</java.version>
-		<spring-cloud.version>2021.0.0</spring-cloud.version>
-		<camunda.spring-boot.version>7.16.0</camunda.spring-boot.version>
+		<java.version>25</java.version>
+		<spring-cloud.version>2026.0.1</spring-cloud.version>
+		<operaton.version>2.2.3</operaton.version>
 	</properties>
 	<dependencies>
 		<dependency>
@@ -32,25 +32,25 @@
 			<artifactId>spring-boot-starter-jdbc</artifactId>
 		</dependency>
 		<dependency>
-			<groupId>org.camunda.bpm.springboot</groupId>
-			<artifactId>camunda-bpm-spring-boot-starter-webapp</artifactId>
-			<version>${camunda.spring-boot.version}</version>
+			<groupId>org.operaton.bpm.springboot</groupId>
+			<artifactId>operaton-bpm-spring-boot-starter-webapp</artifactId>
+			<version>${operaton.version}</version>
 		</dependency>
 		<dependency>
-			<groupId>org.camunda.bpm.springboot</groupId>
-			<artifactId>camunda-bpm-spring-boot-starter-rest</artifactId>
-			<version>${camunda.spring-boot.version}</version>
+			<groupId>org.operaton.bpm.springboot</groupId>
+			<artifactId>operaton-bpm-spring-boot-starter-rest</artifactId>
+			<version>${operaton.version}</version>
 		</dependency>
 
 		<dependency>
-			<groupId>org.camunda.bpm</groupId>
-			<artifactId>camunda-engine-plugin-spin</artifactId>
-			<version>${camunda.spring-boot.version}</version>
+			<groupId>org.operaton.bpm</groupId>
+			<artifactId>operaton-engine-plugin-spin</artifactId>
+			<version>${operaton.version}</version>
 		</dependency>
 		<dependency>
-			<groupId>org.camunda.spin</groupId>
-			<artifactId>camunda-spin-dataformat-all</artifactId>
-			<version>1.13.0</version>
+			<groupId>org.operaton.spin</groupId>
+			<artifactId>operaton-spin-dataformat-all</artifactId>
+			<version>${operaton.version}</version>
 		</dependency>
 
 		<dependency>

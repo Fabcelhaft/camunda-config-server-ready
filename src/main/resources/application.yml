@@ -4,7 +4,11 @@ spring:
   cloud:
     config:
       enabled: "false"
-camunda.bpm:
+operaton.bpm:
+  generic-properties:
+    properties:
+      # Operaton enforces a history TTL; the Alexandria BPMN models define none. 30 days default.
+      historyTimeToLive: P30D
   admin-user:
     id: demo
     password: demo
