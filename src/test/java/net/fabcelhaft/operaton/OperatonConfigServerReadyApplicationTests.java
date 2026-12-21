@@ -1,10 +1,10 @@
-package net.fabcelhaft.camunda;
+package net.fabcelhaft.operaton;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class CamundaConfigServerReadyApplicationTests {
+class OperatonConfigServerReadyApplicationTests {
 
 	@Test
 	void contextLoads() {
