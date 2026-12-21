@@ -14,8 +14,8 @@ ENV JAVA_OPTS='-Xmx768m' \
 
 EXPOSE 8080
 
-COPY --from=build /target/camunda-config-server-ready-*.jar /camunda-config-server-ready.jar
+COPY --from=build /target/operaton-config-server-ready-*.jar /operaton-config-server-ready.jar
 
-CMD java -jar /camunda-config-server-ready.jar
+CMD java -jar /operaton-config-server-ready.jar
 
 HEALTHCHECK --interval=10s --timeout=3s CMD wget --no-verbose --tries=1 --spider $HEALTHCHECK_URL || exit 1

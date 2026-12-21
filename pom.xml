@@ -8,10 +8,10 @@
 		<version>4.2.1</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>net.fabcelhaft.camunda</groupId>
-	<artifactId>camunda-config-server-ready</artifactId>
+	<groupId>net.fabcelhaft.operaton</groupId>
+	<artifactId>operaton-config-server-ready</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>camunda-config-server-ready</name>
+	<name>operaton-config-server-ready</name>
 	<description>Demo project for Spring Boot</description>
 	<properties>
 		<java.version>25</java.version>
